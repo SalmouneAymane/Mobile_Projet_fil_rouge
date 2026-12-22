@@ -6,12 +6,12 @@ paginate: true
 style: |
   section {
     font-family: "Aptos", "Segoe UI", sans-serif;
-    background: #f8fafc;
-    color: #172033;
+    background: #fcf3f4;
+    color: #0e0506;
     padding: 48px 64px;
   }
   h1, h2 {
-    color: #243b6b;
+    color: #d4424e;
   }
   h1 {
     font-size: 2.4em;
@@ -21,8 +21,8 @@ style: |
     margin-bottom: 0.7em;
   }
   ul {
-    font-size: 1.25em;
-    line-height: 1.65;
+    font-size: 1.15em;
+    line-height: 1.55;
   }
   section.title-slide {
     display: flex;
@@ -45,7 +45,6 @@ style: |
     max-height: 88px;
     width: auto;
     object-fit: contain;
-    filter: drop-shadow(0 3px 8px rgba(36, 59, 107, 0.12));
   }
   section.image-only {
     display: flex;
@@ -55,50 +54,48 @@ style: |
     gap: 12px;
     padding: 24px;
   }
-  section.image-only img {
-    max-width: 96%;
-    max-height: 78%;
-    object-fit: contain;
-  }
-  section.diagram-slide img {
-    display: block;
-    max-width: 90%;
-    max-height: 440px;
-    width: auto;
-    margin: 0 auto;
-    object-fit: contain;
-  }
 ---
 
 <!-- _class: title-slide -->
 
-# Rapport de projet e-learning platforme
+# Plateforme d'apprentissage en ligne
 
 <div class="brand-row">
   <img src="ofppt.png" alt="Logo OFPPT" />
   <img src="solicode.png" alt="Logo SOLICODE" />
 </div>
 
-Aymane salmoune  
+**Bilan du sprint : cadrage, conception et socle technique**
+
+Aymane Salmoune<br>
 Encadrant : ES-Sarraj Fouad
 
 ---
 
 ## Remerciements
 
+
 ---
 
 ## Introduction
+
+Ce support présente les travaux réalisés pendant le sprint actuel. Les fonctionnalités métier et les retours du tuteur et de l'apprenant ne sont pas présentés comme achevés.
 
 ---
 
 ## Contexte du projet
 
+- **Tuteur (Sabiri) :** souhaite mieux organiser ses cours et réduire la gestion manuelle des groupes, ressources et liens.
+- **Apprenant (Amine) :** souhaite accéder simplement aux vidéos et PDF, voir sa progression et retrouver le feedback du tuteur.
+- Ces besoins proviennent de cartes d'empathie existantes et restent à valider avec les utilisateurs.
+
 ---
 
-## <!-- _class: image-only -->
+<!-- _class: image-only -->
 
 ## Méthode de travail
+
+Travail réalisé autour du cadrage du produit, de la conception d'une première page d'accueil et de la mise en place d'un socle Laravel.
 
 ---
 
@@ -106,14 +103,23 @@ Encadrant : ES-Sarraj Fouad
 
 ## Scrum
 
-![Méthode Scrum](../rapport/SCRUM/scrum.png)
+### Travaux du sprint
+
+- Cadrage et vision produit adaptés à la plateforme d'apprentissage.
+- UI kit, parcours utilisateur et maquette de page d'accueil.
+- Socle Laravel, route `/hello`, test ciblé et build Vite vérifiés.
+
+### Revue
+
+Retours, participants, date et décision de revue :
+
 
 ---
+
 <!-- _class: image-only -->
 
 ## Processus 2TUP
 
-![Processus 2TUP](../rapport/2TUP/images.jpg)
 
 ---
 
@@ -121,69 +127,95 @@ Encadrant : ES-Sarraj Fouad
 
 ## Design Thinking
 
-![Design Thinking](../rapport/design_thinking/design_thinking.jpg)
+Les cartes d'empathie de Sabiri et Amine ont servi de base au cadrage et à la conception. Aucune séance de validation avec le tuteur et l'apprenant n'est renseignée dans ce bilan.
 
 ---
 
 ## Branche fonctionnelle
 
+Le périmètre documenté concerne l'organisation des cours et des ressources, l'accès apprenant, la progression de base et le feedback du tuteur.
+
 ---
 
 ## Carte d'empathie
+
+- **Tuteur :** beaucoup de gestion manuelle avec WhatsApp et Drive; préoccupations sur l'accès et le partage des contenus.
+- **Apprenant :** accès perturbé par des liens indisponibles et une connexion peu pratique; besoin de visibilité sur ses leçons et les retours reçus.
+- Ces éléments sont des hypothèses à valider, et non des résultats de tests utilisateurs.
 
 ---
 
 ## Définition du problème
 
+Comment aider les tuteurs à organiser et partager leurs cours avec moins de gestion manuelle, tout en donnant aux apprenants un accès fiable aux leçons, une progression compréhensible et un accès simple au feedback ?
+
 ---
 
 ## Idéation
 
+
 ---
 
-<!-- _class: diagram-slide -->
+<!-- _class: image-only -->
 
 ## Diagramme de cas d'utilisation
 
-![Diagramme de cas d'utilisation](diagramme-cas-utilisation.png)
 
 ---
 
 ## Stack technologique
 
-- **Backend** · PHP 8.2 · Laravel 12
-- **Autorisations** · Spatie Laravel Permission
-- **Mobile** · NativePHP
-- **Frontend** · Blade · Tailwind CSS · Alpine · Preline · Vite
-- **Base de données** · MySQL
-- **Diagrammes** · Mermaid · PlantUML
+### Orientation documentée
+
+- **Backend :** PHP et Laravel
+- **Base de données :** MySQL
+- **Frontend :** Blade, Tailwind CSS, Preline UI et Alpine.js
+- **Build :** Vite
+- **Mobile :** NativePHP, à confirmer par un prototype technique
+- **Tests :** PHPUnit ou Pest
+
+### Socle vérifié
+
+- Laravel 13 et PHP 8.5 installés dans `src/`.
+- Route `/hello` enregistrée.
+- Test `HelloWorldTest` : **1 test réussi, 4 assertions**.
+- Assets Vite compilés.
 
 ---
+
+<!-- _class: image-only -->
 
 ## Architecture
 
-![diagram architecture](image.png)
+Le socle vérifié comprend le parcours initial route Laravel → contrôleur → vue Blade via `/hello`. L'architecture métier des cours, ressources et comptes reste à concevoir.
 
 ---
-
 
 ## Maquettes
 
+- UI kit adapté aux couleurs `#0e0506`, `#fcf3f4`, `#d4424e`, `#e87f87` et `#e8525f`.
+- Page d'accueil apprenant avec cours à reprendre, progression, recherche et filtres de cours.
+- Menu mobile, thème clair/sombre, filtrage et remise à zéro essayés dans le navigateur.
+- Données de cours et de progression illustratives; maquette non reliée aux fonctionnalités Laravel.
+
 ---
 
-<!-- _class: diagram-slide -->
+<!-- _class: image-only -->
 
 ## Diagramme de classes
 
-![Diagramme de classes](diagramme-classes.png)
 
 ---
 
+## Réalisation
 
-
-## Realisation
+- `php artisan test --filter=HelloWorldTest` : **1 test réussi, 4 assertions**.
+- `npm run build` : assets Vite compilés.
+- La route `/hello` fonctionne dans le socle Laravel.
+- Les parcours de cours, l'authentification, la progression et le feedback ne sont pas encore implémentés.
 
 ---
 
 ## Conclusion
 
+Le sprint a permis de préparer le cadrage, la conception de la page d'accueil et le socle technique de la plateforme. La validation avec le tuteur et l'apprenant ainsi que le développement des fonctionnalités métier restent à compléter.

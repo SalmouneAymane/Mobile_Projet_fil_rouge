@@ -37,15 +37,22 @@ title: Rapport
 
 ## Introduction
 
+Ce rapport conserve la structure prévue pour le rapport du projet et renseigne uniquement les travaux réalisés pendant le sprint actuel. Le sprint a porté sur le cadrage d'une plateforme d'apprentissage en ligne, l'adaptation de ses documents de conception, la création d'une maquette de page d'accueil et la vérification d'un socle Laravel.
 
 ## Contexte du projet
 
+Les cartes d'empathie disponibles décrivent les besoins de deux profils :
+
+- **Sabiri, tuteur :** gère ses cours et ses liens à travers plusieurs outils, et souhaite réduire le travail manuel tout en limitant le partage non autorisé de ses ressources.
+- **Amine, apprenant :** utilise des vidéos et des PDF, rencontre des liens indisponibles ou une connexion compliquée, et souhaite suivre sa progression et retrouver les retours du tuteur.
+
+Ces éléments sont des hypothèses de travail tirées des cartes d'empathie. Leur validation avec des tuteurs et des apprenants reste à faire.
 
 ## Cahier des charges
 
+La [note de cadrage](../docs/cadrage/note-cadrage.md) a été adaptée à ces besoins. Le périmètre documenté comprend l'organisation des cours, le partage des leçons et ressources, l'accès étudiant, la progression de base et le feedback du tuteur. Les paiements, la messagerie instantanée et toute garantie d'empêcher la copie des ressources sont exclus du périmètre initial.
 
 ## Méthodologie de travail
-
 
 ### Méthodologie Scrum
 
@@ -53,131 +60,54 @@ title: Rapport
 
 ##### La méthode SCRUM
 
-La méthodologie Scrum est une méthodologie agile qui permet de gérer un projet de manière flexible et collaborative, en favorisant la livraison progressive de fonctionnalités. Elle repose sur l'itération, la priorisation des tâches et la communication régulière entre les membres de l'équipe. Dans le cadre de ce projet Promatch, nous avons organisé le travail selon les principes de Scrum, ce qui nous a permis de mieux planifier, suivre et livrer les différentes fonctionnalités de manière efficace.
+Le travail du sprint a été organisé autour de livrables de cadrage, de conception et de mise en place technique. Les dates, participants et résultats d'une revue avec les utilisateurs ne sont pas renseignés dans ce rapport.
 
-![Figure 3 : La méthode SCRUM](Méthodologie Scrum/scrum.png)
+**Travaux de ce sprint :**
 
-*Figure 3 : La méthode SCRUM*
-
-**Principe Scrum :**
-
-- **Transparence** : visibilité complète sur les tâches, les objectifs et l'avancement du projet pour toute l'équipe.
-- **Inspection** : évaluation régulière à la fin de chaque sprint afin d'identifier les erreurs, les blocages et les axes d'amélioration.
-- **Adaptation** : ajustement du plan de travail en fonction des retours et des résultats obtenus lors des sprints.
+- Adaptation du cadrage et de la vision produit à la plateforme d'apprentissage.
+- Création du UI kit, du parcours utilisateur et de la maquette de la page d'accueil.
+- Installation et vérification d'un socle Laravel dans `src/`.
 
 **Organisation du projet en sprints :**
 
+###### Sprint 0
+
+- Cadrage du projet et adaptation de la vision produit.
+- Conception du parcours et de la page d'accueil apprenant.
+- Mise en place du socle Laravel, de la route `/hello` et du test ciblé.
+
 ###### Sprint 1
 
--
 
-###### Sprint 2 :
+###### Sprint 2
 
--
 
 ### Processus 2TUP
 
-##### 2.3 2TUP
-
-###### Définition
-
-La méthode **2TUP** (*Two Tracks Unified Process*) est une méthode de
-développement logiciel agile et itérative. Elle peut être adaptée au contexte
-de **[Nom du projet]**, à ses objectifs et aux besoins de **[utilisateurs ou
-organisation]**.
-
-Sa particularité repose sur une architecture en « Y » qui sépare
-distinctement deux axes de réflexion :
-
-- **la branche fonctionnelle**, consacrée à la compréhension des utilisateurs,
-  des processus et des besoins métier ;
-- **la branche technique**, consacrée à l'étude des contraintes techniques,
-  à la conception de l'architecture et au choix des technologies.
-
-La branche fonctionnelle permet de définir **[fonctionnalités ou besoins
-principaux]**, tandis que la branche technique permet de déterminer
-l'architecture et les outils nécessaires, tels que **[langages, frameworks,
-base de données ou services]**.
-
-Ces deux branches progressent en parallèle, puis se rejoignent dans une phase
-de réalisation. Cette organisation permet de limiter les risques, de vérifier
-la cohérence entre les besoins métier et la solution technique, et de faire
-évoluer progressivement le produit.
-
-###### Schéma
-
-Le schéma suivant présente le fonctionnement général de la méthode 2TUP.
-Les éléments entre crochets peuvent être remplacés par les informations
-propres à chaque projet.
-
-![schema](Processus 2TUP/images.jpg)
-
-**Figure [numéro] : Processus 2TUP appliqué à [Nom du projet]**
-
-La branche fonctionnelle part de la capture des besoins et aboutit à
-l'analyse fonctionnelle. En parallèle, la branche technique part des besoins
-techniques et aboutit à la définition de l'architecture et des technologies.
-La convergence des deux branches déclenche la phase de réalisation, qui
-comprend la conception, le codage, les tests, la recette et le déploiement.
-
-###### Conclusion
-
-La méthode 2TUP fournit un cadre de travail structuré et adaptable pour la
-réalisation de **[Nom du projet]**. La séparation entre les branches
-fonctionnelle et technique facilite la compréhension des besoins et permet de
-prendre les décisions techniques au moment approprié.
-
-En réunissant ces deux branches dans une phase de réalisation progressive,
-la méthode favorise la maîtrise des risques, l'amélioration continue et
-l'alignement du produit final sur les besoins de **[utilisateurs ou
-organisation]**. Elle constitue ainsi une approche pertinente pour les
-projets dont les exigences fonctionnelles et les contraintes techniques
-doivent être analysées conjointement.
 
 ### Design Thinking
 
-Ainsi, l’adoption de la méthode Scrum a permis d’assurer une organisation efficace du travail et une meilleure gestion du projet. Elle a contribué à améliorer la qualité des fonctionnalités développées et à garantir un déroulement structuré du projet ImmoSync.
-
-##### Design thinking
-
-Le Design Thinking est une approche de résolution de problèmes centrée sur l’humain. Elle vise à comprendre en profondeur les besoins réels des utilisateurs afin de concevoir des solutions innovantes, utiles et adaptées. Cette méthode est largement utilisée dans les domaines du design, de la technologie, de l’éducation et de l’innovation pour répondre à des problématiques complexes.
-
-<div align="center">
-  <img src="Design Thinking/design_thinking.jpg" alt="Méthodologie Design Thinking" width="700" />
-</div>
-
-*Figure : Méthodologie Design Thinking*
-
-Le Design Thinking est particulièrement utilisé pour :
-
-- Encourager la créativité et l’innovation dans la conception de solutions ;
-- Proposer des réponses réellement adaptées aux besoins des utilisateurs ;
-- Favoriser la collaboration entre différentes équipes de travail ;
-- Résoudre des problèmes complexes ou mal définis de manière structurée.
-
-##### Les étapes du Design Thinking
-
-Le processus du Design Thinking se compose de plusieurs étapes essentielles :
-
-- **Empathie (Empathize)** : cette étape consiste à comprendre l’utilisateur en l’observant, en l’interrogeant et en analysant son comportement. L’objectif est d’identifier ses besoins, ses attentes et ses difficultés réelles.
-- **Définition du problème (Define)** : elle permet de regrouper les informations collectées afin de formuler un problème clair et centré sur l’utilisateur, souvent exprimé sous forme de question comme : « Comment pourrions-nous améliorer… ? »
-- **Idéation (Ideate)** : cette phase consiste à générer un maximum d’idées possibles sans jugement, en utilisant des techniques comme le brainstorming ou le mind mapping afin de stimuler la créativité.
-- **Prototype** : elle consiste à créer une version simplifiée de la solution proposée (maquette, interface ou modèle) afin de tester rapidement les idées.
-- **Test** : cette dernière étape permet de tester le prototype auprès des utilisateurs, de recueillir leurs retours et d’améliorer la solution en fonction des résultats obtenus.
-
-Le Design Thinking est donc une méthode structurée et flexible qui permet de transformer une idée en solution concrète en mettant toujours l’utilisateur au centre du processus.
+Les cartes d'empathie de Sabiri et Amine ont servi de base pour adapter le cadrage, la vision produit et les parcours proposés. Les hypothèses doivent encore être confrontées aux retours de tuteurs et d'apprenants.
 
 ## Planification
 
 
 ## Branche fonctionnelle
 
+Le cadrage fonctionnel réalisé pendant ce sprint est centré sur l'organisation des cours et des ressources pour les tuteurs, ainsi que sur l'accès fiable, la progression et le feedback pour les apprenants.
 
 ### Carte d'empathie
 
+Les cartes existantes font ressortir deux besoins principaux :
+
+- Le tuteur souhaite limiter le temps passé à gérer des groupes, des accès et des liens répartis dans WhatsApp et Drive, tout en étant rassuré sur le partage de ses ressources.
+- L'apprenant souhaite accéder facilement aux vidéos et aux PDF, comprendre sa progression et retrouver le feedback reçu.
+
+Ces besoins ne constituent pas encore des résultats d'entretiens ou de tests réalisés pendant ce sprint.
 
 ### Définition du problème
 
+Comment aider les tuteurs à organiser et partager leurs cours avec moins de gestion manuelle, tout en permettant aux apprenants d'accéder de façon fiable aux leçons, de suivre leur progression et de retrouver le feedback ?
 
 ### Idéation
 
@@ -187,198 +117,48 @@ Le Design Thinking est donc une méthode structurée et flexible qui permet de t
 
 ## Branche technique
 
-Dans cette section, nous présentons la branche technique de notre projet, qui consiste à décrire les choix technologiques, les outils et les architectures adoptés pour assurer le bon fonctionnement de l'application, tout en garantissant une solution performante, sécurisée et adaptée aux besoins identifiés.
-
----
-
-#### Choix technologiques
-
-Dans le cadre de ce projet, plusieurs technologies modernes et complémentaires ont été sélectionnées pour garantir la performance, la maintenabilité, la sécurité et la rapidité de la plateforme de gestion de copropriété immobilière.
-
-### Technologies Backend
-
-- **PHP 8.2+ et Laravel 12.0** : Ce duo technologique est utilisé pour développer le backend en architecture MVC, garantissant une base sécurisée, des performances accrues et un code structuré.
-- **Spatie Laravel Permission 7.4** : Bibliothèque pour la gestion professionnelle des rôles et des autorisations, garantissant un cloisonnement strict des accès.
-- **NativePHP** : Framework pour transformer l'application Laravel en application mobile (Android, iOS) pour les résidents.
-
-### Technologies Frontend
-
-- **Blade Templates** : Moteur de rendu HTML, natif de Laravel, utilisé pour structurer l'interface utilisateur en composants réutilisables.
-- **Tailwind CSS** : Framework CSS utilitaire ultra-rapide, permettant de concevoir une interface sur mesure, moderne, responsive et compatible mode sombre.
-- **Alpine** : Framework JavaScript léger et réactif, utilisé pour les animations du frontend (barres de recherche, modales, menus déroulants).
-- **Preline** : Bibliothèque de composants UI basés sur Tailwind CSS, accélérant le développement avec des modèles prêts à l'emploi.
-- **Vite** : Outil de build moderne, optimisant la compilation des ressources CSS/JS pour un chargement de page ultra-rapide en production.
-
-### Base de données
-
-- **MySQL** : Système de gestion de base de données relationnelle (SGBDR) fiable, utilisé pour stocker l'intégralité des données de l'application.
-
-### Outils et utilitaires externes
-
-- **Mermaid** : Outil permettant de générer des schémas et diagrammes à partir d'une syntaxe textuelle simple.
-- **PlantUML** : Solution utilisée pour concevoir les différents diagrammes UML nécessaires à l'analyse et à la documentation du système.
+Ce sprint a documenté une orientation technique et préparé un socle Laravel. Les fonctionnalités métier de la plateforme ne sont pas encore implémentées.
 
 ### Stack technologique
 
-Dans cette section, nous présentons la branche technique de notre projet, qui consiste à décrire les choix technologiques, les outils et les architectures adoptés pour assurer le bon fonctionnement de l'application, tout en garantissant une solution performante, sécurisée et adaptée aux besoins identifiés.
+La stack conservée dans le [document technique](../docs/cadrage/stack-technique.md) est Laravel/PHP, MySQL, Tailwind CSS, Preline UI, Alpine.js, NativePHP pour une expérience Android à valider, et PHPUnit ou Pest pour les tests.
 
----
-
-##### Choix technologiques
-
-Dans le cadre de ce projet, plusieurs technologies modernes et complémentaires ont été sélectionnées pour garantir la performance, la maintenabilité, la sécurité et la rapidité de la plateforme de gestion de copropriété immobilière.
-
-###### Technologies Backend
-
-- **PHP 8.2+ et Laravel 12.0** : Ce duo technologique est utilisé pour développer le backend en architecture MVC, garantissant une base sécurisée, des performances accrues et un code structuré.
-- **Spatie Laravel Permission 7.4** : Bibliothèque pour la gestion professionnelle des rôles et des autorisations, garantissant un cloisonnement strict des accès.
-- **NativePHP** : Framework pour transformer l'application Laravel en application mobile (Android, iOS) pour les résidents.
-
-###### Technologies Frontend
-
-- **Blade Templates** : Moteur de rendu HTML, natif de Laravel, utilisé pour structurer l'interface utilisateur en composants réutilisables.
-- **Tailwind CSS** : Framework CSS utilitaire ultra-rapide, permettant de concevoir une interface sur mesure, moderne, responsive et compatible mode sombre.
-- **Alpine** : Framework JavaScript léger et réactif, utilisé pour les animations du frontend (barres de recherche, modales, menus déroulants).
-- **Preline** : Bibliothèque de composants UI basés sur Tailwind CSS, accélérant le développement avec des modèles prêts à l'emploi.
-- **Vite** : Outil de build moderne, optimisant la compilation des ressources CSS/JS pour un chargement de page ultra-rapide en production.
-
-###### Base de données
-
-- **MySQL** : Système de gestion de base de données relationnelle (SGBDR) fiable, utilisé pour stocker l'intégralité des données de l'application.
-
-###### Outils et utilitaires externes
-
-- **Mermaid** : Outil permettant de générer des schémas et diagrammes à partir d'une syntaxe textuelle simple.
-- **PlantUML** : Solution utilisée pour concevoir les différents diagrammes UML nécessaires à l'analyse et à la documentation du système.
+Dans le code de `src/`, Laravel 13 et PHP 8.5 sont installés. Les assets Vite ont été compilés. La présence des autres outils dans le document de stack décrit l'orientation envisagée et ne signifie pas qu'ils sont tous intégrés ou validés dans l'application.
 
 ### Architecture logicielle
 
-#### Architecture du système
-
-##### Architecture MVC
-
-Le modèle MVC répartit une application en trois rôles :
-
-- **Modèle** : représente les données et les règles qui leur sont liées.
-- **Vue** : affiche les informations et reçoit les actions de l’utilisateur.
-- **Contrôleur** : reçoit une action, sollicite le modèle et transmet le résultat à la vue.
-
-```mermaid
-flowchart LR
-    U[Utilisateur] -->|action| V[Vue]
-    V -->|requête| C[Contrôleur]
-    C -->|lecture ou modification| M[Modèle]
-    M -->|données| C
-    C -->|résultat à afficher| V
-    V -->|affichage| U
-```
-
-_Figure 1 — Échange MVC : le contrôleur coordonne la vue et le modèle lors d’une requête._
-
-Dans le projet, MVC sert de **repère de compréhension**, mais n’est pas appliqué strictement : l’interface HTML/JavaScript est côté navigateur, tandis que le point d’entrée PHP et les classes de traitement jouent les rôles de coordination. La classe `Genre` représente les données métier.
-
-##### Architecture 3-tiers
-
-Cette architecture sépare l’application en couches qui communiquent de proche en proche :
-
-- **Présentation** : interface HTML/JavaScript ; envoie les requêtes et affiche les réponses.
-- **Logique métier** : traite les opérations demandées par l’utilisateur.
-- **Accès aux données** : lit et écrit les données dans leur support de stockage.
-
-```mermaid
-flowchart TB
-    U[Utilisateur] --> P[Présentation<br/>HTML / JavaScript]
-    P -->|requête HTTP / JSON| L[Logique métier<br/>PHP]
-    L --> A[Accès aux données<br/>GestionGenre ou DAO]
-    A --> D[(Fichier JSON)]
-    D -->|données| A
-    A -->|résultat| L
-    L -->|réponse JSON| P
-    P -->|affichage| U
-```
-
-_Figure 2 — Les trois tiers séparent l’interface, le traitement des opérations et le stockage._
-
-##### Architecture globale
-
-Le projet permet de consulter et d’ajouter des genres. L’interface du navigateur communique avec une API PHP via `fetch`. Les données sont conservées dans un fichier JSON ; elles ne sont pas stockées dans une base de données relationnelle.
-
-```mermaid
-flowchart LR
-    U[Utilisateur] <-->|interface| UI[Navigateur<br/>index.html et app.js]
-    UI -->|GET / POST<br/>JSON| API[API PHP<br/>backend/api/api.php]
-    API --> T[Traitement PHP<br/>contrôleur ou service]
-    T --> A[Accès aux données<br/>GestionGenre ou GenreDAO]
-    A -->|crée des objets| G[Modèle Genre]
-    A <-->|lecture / écriture| D[(backend/data<br/>fichier JSON des genres)]
-    API -->|réponse JSON| UI
-```
-
-_Figure 3 — Architecture commune aux versions du projet ; les noms des classes varient selon la version._
-
-Le parcours d’une requête est le suivant :
-
-1. `app.js` envoie une requête **GET** pour afficher les genres ou **POST** pour en ajouter un.
-2. `api.php` transmet l’opération au traitement PHP, puis à la classe qui lit ou met à jour le fichier JSON.
-3. Le résultat est renvoyé au navigateur au format JSON ; l’interface affiche la liste actualisée.
+Le socle Laravel contient une route `/hello` reliée à un contrôleur et à une vue Blade. Cette vérification couvre le parcours initial route-contrôleur-vue ; l'architecture métier des cours, des ressources, des comptes et de la progression reste à concevoir.
 
 ### Prototype (fonctionnalités, classes)
 
-Le projet technique décrit dans les documents est une application web de
-gestion d’une plateforme musicale. Son objectif est de permettre à un
-administrateur de gérer les genres musicaux, les artistes et les morceaux.
-La version décrite sert de prototype CRUD.
-
-#### Fonctionnalités clés
-
-- **Gestion des genres** : ajouter, afficher, modifier et supprimer des
-  genres musicaux.
-- **Gestion des artistes** : ajouter des artistes avec leur nom et leur
-  image de profil.
-- **Gestion des morceaux** : enregistrer un titre, une couverture, un
-  fichier audio, son statut et sa date de publication.
-- **Association des données** : chaque morceau est lié à un artiste et à un
-  genre.
-- **Organisation du catalogue** : centraliser les musiques par genre et par
-  artiste.
-
-#### Modèle de données principal
-
-- **Artistes** : `id`, `ArtistName`, `dateOfCreation`, `ProfilePicture`.
-- **Genres** : `id`, `genreName`.
-- **Morceaux** : `id`, `SongTitle`, `dateOfCreation`, `ProfilePicture`,
-  `songFilePath`, `status`, `dateOfPublication`, `artist_id`, `genre_id`.
-
-Un artiste peut avoir plusieurs morceaux et un genre peut contenir plusieurs
-morceaux. Chaque morceau appartient à un seul artiste et à un seul genre.
-
-#### Structure technique décrite
-
-- **Frontend** : HTML, CSS/Tailwind CSS et JavaScript.
-- **Backend** : PHP, contrôleurs, services, DAO ou accès aux données, et API
-  REST simple.
-- **Base de données** : schéma SQL de référence pour MySQL/MariaDB ;
-  implémentation prototype possible via un fichier JSON.
+La maquette de la page d'accueil est un prototype d'interface. Aucun modèle métier de cours, de leçon, de progression ou de feedback n'a été réalisé pendant ce sprint.
 
 ## Conception
 
+Le UI kit, le parcours utilisateur et la page d'accueil ont été adaptés à l'identité visuelle et aux besoins de la plateforme.
 
 ### Diagramme de classes
 
 
 ### Maquettes
 
+Le [UI kit](../docs/conception/ui-kit.md) applique les couleurs fournies : texte `#0e0506`, fond `#fcf3f4`, primaire `#d4424e`, secondaire `#e87f87` et accent `#e8525f`.
+
+La [maquette de la page d'accueil](../docs/conception/maquettes/index.html) présente un parcours apprenant avec reprise d'un cours, indication de progression, recherche et filtres de cours, ainsi que des points d'accès au feedback et à l'espace tuteur. Les cours et progressions affichés sont des exemples.
+
+Les interactions de recherche et de filtrage, l'état sans résultat et sa réinitialisation, la navigation mobile et le changement de thème ont été vérifiés dans un navigateur. Cette vérification porte sur la maquette, pas sur une recette avec des utilisateurs.
 
 ## Réalisation
 
+Le socle technique a été vérifié avec un test ciblé et un build des assets. Les fonctionnalités métier prévues dans le cadrage restent à réaliser.
 
 ### Interfaces
 
+- La route `/hello` est enregistrée dans `src/`.
+- `HelloWorldTest` passe : **1 test et 4 assertions**.
+- `npm run build` compile les assets Vite.
+- La maquette HTML de la page d'accueil est consultable séparément ; elle ne constitue pas encore une interface reliée aux fonctionnalités métier Laravel.
 
 ## Conclusion
 
-Ce prototype a permis de valider l’organisation entre la base de données, le
-backend et le frontend pour une application de gestion musicale. Il sert de
-base à une version plus avancée avec authentification, gestion complète des
-artistes, téléversement de fichiers audio et interface d’administration plus
-complète.
+Ce sprint a produit un cadrage, une vision produit, un UI kit, un parcours utilisateur et une maquette adaptés à une plateforme d'apprentissage en ligne. Le socle Laravel, la route `/hello`, le test ciblé et le build Vite ont également été vérifiés. Les fonctionnalités métier et la validation avec un tuteur et un apprenant restent à compléter.
