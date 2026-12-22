@@ -3,7 +3,11 @@ layout: default
 title: Rapport
 ---
 
-# Rapport
+# Rapport de Projet : MathPath
+
+> Document consolidé du projet.
+
+> Date : 18 décembre 2026
 
 #### Table des matières
 
@@ -37,7 +41,9 @@ title: Rapport
 
 ## Introduction
 
-Ce rapport conserve la structure prévue pour le rapport du projet et renseigne uniquement les travaux réalisés pendant le sprint actuel. Le sprint a porté sur le cadrage d'une plateforme d'apprentissage en ligne, l'adaptation de ses documents de conception, la création d'une maquette de page d'accueil et la vérification d'un socle Laravel.
+Le **projet MathPath** est réalisé dans le cadre de la formation développeur au centre Solicode Tanger. Il vise à proposer une plateforme de cours de mathématiques destinée aux étudiants de première année universitaire.
+
+Le Sprint 0 a porté sur le cadrage du produit, l'analyse des besoins des utilisateurs, la définition du backlog, la conception de l'interface et la réalisation d'une maquette interactive.
 
 ## Contexte du projet
 
@@ -54,32 +60,43 @@ La [note de cadrage](../docs/cadrage/note-cadrage.md) a été adaptée à ces be
 
 ## Méthodologie de travail
 
-### Méthodologie Scrum
+### Méthode Scrum
 
 #### Méthode de travail
 
 ##### La méthode SCRUM
 
-Le travail du sprint a été organisé autour de livrables de cadrage, de conception et de mise en place technique. Les dates, participants et résultats d'une revue avec les utilisateurs ne sont pas renseignés dans ce rapport.
+La méthodologie Scrum permet de gérer MathPath de manière progressive. Le projet est découpé en sprints, puis les besoins sont priorisés, réalisés, vérifiés et ajustés lors des revues.
 
 **Travaux de ce sprint :**
 
-- Adaptation du cadrage et de la vision produit à la plateforme d'apprentissage.
-- Création du UI kit, du parcours utilisateur et de la maquette de la page d'accueil.
-- Installation et vérification d'un socle Laravel dans `src/`.
+- Adaptation du cadrage et de la vision produit à une plateforme de mathématiques.
+- Création des cartes d'empathie, personas et du Product Backlog.
+- Création du UI kit, du parcours utilisateur et de la maquette responsive.
+- Vérification des recherches, filtres, thèmes et actions de navigation dans le navigateur.
 
 **Organisation du projet en sprints :**
 
 ###### Sprint 0
 
-- Cadrage du projet et adaptation de la vision produit.
-- Conception du parcours et de la page d'accueil apprenant.
-- Mise en place du socle Laravel, de la route `/hello` et du test ciblé.
+- Cadrage du projet et finalisation de la vision produit.
+- Conception du parcours de l'étudiant et de la page d'accueil.
+- Réalisation de la maquette interactive destinée aux cours de mathématiques.
+- Revue du 18 décembre 2026 et décision GO conditionnel.
 
-###### Sprint 1
+###### Sprint 1 : cours et ressources
+
+- Mise en place des matières de mathématiques.
+- Gestion des cours et des leçons.
+- Accès aux ressources PDF et aux exercices.
 
 
-###### Sprint 2
+###### Sprint 2 : progression et feedback
+
+- Suivi des leçons terminées.
+- Affichage de la prochaine leçon.
+- Commentaires du tuteur sur les exercices.
+- Authentification et contrôle d'accès.
 
 
 ### Processus 2TUP
@@ -117,21 +134,21 @@ Comment aider les tuteurs à organiser et partager leurs cours avec moins de ges
 
 ## Branche technique
 
-Ce sprint a documenté une orientation technique et préparé un socle Laravel. Les fonctionnalités métier de la plateforme ne sont pas encore implémentées.
+Ce sprint a documenté l'orientation technique du projet. Les fonctionnalités métier de la plateforme ne sont pas encore implémentées.
 
 ### Stack technologique
 
-La stack conservée dans le [document technique](../docs/cadrage/stack-technique.md) est Laravel/PHP, MySQL, Tailwind CSS, Preline UI, Alpine.js, NativePHP pour une expérience Android à valider, et PHPUnit ou Pest pour les tests.
+La stack conservée dans le [document technique](../docs/cadrage/stack-technique.md) comprend PHP, Laravel, MySQL, HTML, Tailwind CSS, JavaScript, une API JSON et PHPUnit ou Pest pour les tests.
 
-Dans le code de `src/`, Laravel 13 et PHP 8.5 sont installés. Les assets Vite ont été compilés. La présence des autres outils dans le document de stack décrit l'orientation envisagée et ne signifie pas qu'ils sont tous intégrés ou validés dans l'application.
+La maquette actuelle utilise HTML, CSS et JavaScript. Elle ne dépend pas encore du backend Laravel, et les autres outils documentés pour les sprints suivants doivent être validés avant leur intégration.
 
 ### Architecture logicielle
 
-Le socle Laravel contient une route `/hello` reliée à un contrôleur et à une vue Blade. Cette vérification couvre le parcours initial route-contrôleur-vue ; l'architecture métier des cours, des ressources, des comptes et de la progression reste à concevoir.
+L'architecture prévue sépare les modèles, repositories et services. Une API PHP devra transmettre les données des cours, matières, leçons, ressources et utilisateurs à l'interface. Cette architecture reste à implémenter.
 
 ### Prototype (fonctionnalités, classes)
 
-La maquette de la page d'accueil est un prototype d'interface. Aucun modèle métier de cours, de leçon, de progression ou de feedback n'a été réalisé pendant ce sprint.
+La maquette de la page d'accueil est un prototype d'interface. Aucun modèle métier de matière, cours, leçon, progression ou feedback n'a été réalisé pendant le Sprint 0.
 
 ## Conception
 
@@ -144,21 +161,23 @@ Le UI kit, le parcours utilisateur et la page d'accueil ont été adaptés à l'
 
 Le [UI kit](../docs/conception/ui-kit.md) applique les couleurs fournies : texte `#0e0506`, fond `#fcf3f4`, primaire `#d4424e`, secondaire `#e87f87` et accent `#e8525f`.
 
-La [maquette de la page d'accueil](../docs/conception/maquettes/index.html) présente un parcours apprenant avec reprise d'un cours, indication de progression, recherche et filtres de cours, ainsi que des points d'accès au feedback et à l'espace tuteur. Les cours et progressions affichés sont des exemples.
+La [maquette de la page d'accueil](../docs/conception/maquettes/index.html) présente un catalogue de mathématiques pour les étudiants de première année. Elle comprend un cours à reprendre, l'indication de progression, la recherche, les filtres par matière, les liens vers les ressources et les points d'accès au feedback et à l'espace tuteur. Les cours et progressions affichés sont des exemples.
 
 Les interactions de recherche et de filtrage, l'état sans résultat et sa réinitialisation, la navigation mobile et le changement de thème ont été vérifiés dans un navigateur. Cette vérification porte sur la maquette, pas sur une recette avec des utilisateurs.
 
 ## Réalisation
 
-Le socle technique a été vérifié avec un test ciblé et un build des assets. Les fonctionnalités métier prévues dans le cadrage restent à réaliser.
+Pendant cette session, le travail de réalisation s'est concentré sur la maquette interactive MathPath et sur les documents associés au cadrage. La maquette présente un catalogue de mathématiques destiné aux étudiants de première année universitaire, avec recherche, filtres par matière et reprise d'un cours.
+
+Aucune fonctionnalité métier n'a été implémentée pendant cette session. L'accès aux cours, la gestion des matières, les leçons, les ressources PDF, l'authentification, la progression et le feedback restent des travaux à réaliser dans les prochains sprints.
 
 ### Interfaces
 
-- La route `/hello` est enregistrée dans `src/`.
-- `HelloWorldTest` passe : **1 test et 4 assertions**.
-- `npm run build` compile les assets Vite.
-- La maquette HTML de la page d'accueil est consultable séparément ; elle ne constitue pas encore une interface reliée aux fonctionnalités métier Laravel.
+- La maquette HTML de la page d'accueil est consultable séparément.
+- Elle comprend la navigation, la recherche, les filtres, le thème clair/sombre et la remise à zéro.
+- Elle ne constitue pas encore une interface reliée aux fonctionnalités métier Laravel.
+- Les interfaces de gestion des cours, des leçons, des ressources et du feedback restent à réaliser.
 
 ## Conclusion
 
-Ce sprint a produit un cadrage, une vision produit, un UI kit, un parcours utilisateur et une maquette adaptés à une plateforme d'apprentissage en ligne. Le socle Laravel, la route `/hello`, le test ciblé et le build Vite ont également été vérifiés. Les fonctionnalités métier et la validation avec un tuteur et un apprenant restent à compléter.
+Le Sprint 0 a produit un cadrage, une vision produit, un UI kit, un parcours utilisateur et une maquette adaptés à une plateforme de mathématiques pour les étudiants de première année universitaire. Les fonctionnalités métier, les tests utilisateurs et la validation avec un tuteur et des étudiants restent à compléter dans les sprints suivants.

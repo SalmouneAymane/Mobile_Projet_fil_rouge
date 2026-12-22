@@ -1,32 +1,74 @@
-# Sprint 0 Review Report: Scoping and Mockup Validation
+# Compte rendu de Sprint Review 0 — MathPath
 
-## 1. Session Identification
-- **Reviewed Sprint:** Sprint 0 — Project Scoping, Macro Design, and Home Page Mockup
-- **Date and Format:** 2026-12-09 — Delivery review using the deliverables and interactive mockup
-- **Participants:** Product Owner (Supervisor), Scrum Master, and N3 Technical Delivery Lead
-- **Sprint Goal:** Validate the project scope, Laravel 13 / MySQL stack, Laravel 13 Hello World, MoSCoW backlog, UI Kit, and home page mockup.
+## 1. Informations sur la revue
 
-## 2. Mockup Demonstration and Usability Tests
-The demonstration covers [the mockup](../docs/conception/maquettes/index.html) together with the [UI Kit](../docs/conception/ui-kit.md) and [User Flow](../docs/conception/user-flow.md):
-- **Scenario 1 — Navigation and Hero Section:** The value proposition and community counters are displayed immediately (100% success).
-- **Scenario 2 — Reactive category filtering:** Category and *All* buttons work without a page reload (100% success).
-- **Scenario 3 — Text search:** Keywords entered in the header bar filter cards instantly (100% success).
-- **Scenario 4 — Quick-read modal:** A card opens and closes smoothly when clicked (100% success).
-- **Scenario 5 — Mobile ergonomics (375px):** The layout switches to a one-column grid and the mobile drawer menu opens correctly (100% success).
-- **Product Owner observation:** The public area and contributor area are clearly separated. A complete article page with a 404 error page should be added in Sprint 1.
+- **Sprint :** Sprint 0 — Cadrage du produit et validation de la maquette
+- **Date :** Vendredi 18 décembre 2026
+- **Format :** Présentation des livrables du projet et démonstration de la maquette interactive
+- **Participants :** Product Owner (encadrement), Scrum Master et équipe de réalisation
+- **Objectif du Sprint :** Finaliser le cadrage de MathPath, confirmer les principaux besoins des étudiants et du tuteur, valider la maquette et préparer les priorités du premier incrément.
 
-## 3. Definition of Done Compliance Audit
-- **Documentation quality:** UTF-8 encoding without BOM, no Markdown tables, no checkboxes, and valid relative links.
-- **Compactness:** Each engineering document stays within the 150-line limit.
-- **Mockup and UI Kit:** Tailwind CSS / Preline UI guidelines validated on mobile and desktop.
-- **Technical foundation and Hello World:** Laravel 13.46.0 with PHP 8.5, MySQL 8.0, Vite (Tailwind CSS), and the Hello World page validated (`php artisan test`: `2 passed, 6 assertions`).
+## 2. Livrables présentés
 
-## 4. Sprint 0 Scope Summary
-- **Scoping and Stack:** `note-cadrage.md` and `stack-technique.md` — **Accepted**.
-- **Empathy, Personas, and Vision:** `empathie.md`, `personas.md`, and `vision-produit.md` — **Accepted**.
-- **Product Backlog:** `scrum/product-backlog.md` (US-01 to US-15 prioritized with MoSCoW) — **Accepted**.
-- **UI Kit, User Flow, and Mockup:** `ui-kit.md`, `user-flow.md`, and `maquettes/index.html` — **Accepted**.
+### Cadrage du produit
 
-## 5. Collective Decision: GO
-- **Arbitration:** **GO** — All Definition of Done criteria are satisfied at 100%.
-- **Authorization:** The team starts **Sprint 1** (two-layer architecture, `Article` Eloquent model with MySQL, and a public reading page).
+La [vision produit](../docs/produit/vision-produit.md), les [personas](../docs/analyse/personas.md) et la [carte d'empathie](../docs/analyse/empathie.md) ont été examinées avec l'équipe. Elles confirment que la plateforme doit principalement aider les étudiants de première année universitaire à retrouver des cours de mathématiques organisés et permettre au tuteur de centraliser ses ressources.
+
+Les matières prioritaires retenues sont l'analyse, l'algèbre, l'algèbre linéaire, les probabilités et les statistiques. La préparation aux examens reste une fonction de soutien liée aux cours.
+
+### Product Backlog
+
+Le [Product Backlog](../scrum/product-backlog.md) a été relu avec une priorisation MoSCoW. Les éléments indispensables concernent :
+
+- l'affichage du catalogue de cours ;
+- la recherche et le filtrage par matière ;
+- l'ouverture des leçons ;
+- l'accès aux PDF et aux ressources ;
+- le suivi de progression ;
+- la gestion des matières et des cours par le tuteur ;
+- l'authentification des utilisateurs.
+
+Le paiement, l'application native et les fonctions avancées d'analyse ou d'intelligence artificielle ont été placés hors du périmètre initial.
+
+### Maquette interactive
+
+La démonstration porte sur [la maquette MathPath](../docs/conception/maquettes/index.html). Elle présente un catalogue orienté première année universitaire, un aperçu de la progression, les cours en cours, les filtres de matières et les zones d'aide ou de retour vers les ressources.
+
+## 3. Scénarios de validation
+
+- **Découverte :** Un étudiant arrive sur la page d'accueil et comprend immédiatement que MathPath propose des cours de mathématiques pour sa première année.
+- **Recherche :** L'étudiant saisit un mot-clé pour trouver rapidement un cours ou une notion.
+- **Filtrage :** L'étudiant sélectionne une catégorie telle que Calcul, Algèbre ou Probabilités.
+- **Choix d'un cours :** L'étudiant consulte le titre, le nombre de leçons, les ressources proposées et le nom du tuteur.
+- **Reprise :** L'étudiant identifie le cours en cours et la prochaine leçon à étudier.
+- **Responsive :** La disposition reste lisible sur ordinateur et passe sur une présentation adaptée aux écrans mobiles.
+- **Navigation :** Les liens permettent d'accéder aux sections Catalogue, Fonctionnement et Support.
+
+## 4. Retours des participants
+
+- Le contenu mathématique doit rester le sujet principal de chaque écran.
+- Les exemples doivent couvrir plusieurs matières de première année au lieu de mélanger des thèmes sans lien avec les études universitaires.
+- La progression doit être simple à comprendre et liée aux leçons réelles.
+- Les documents PDF, les exercices corrigés et les solutions détaillées doivent être faciles à retrouver.
+- Le tuteur doit pouvoir distinguer clairement les ressources publiques et les ressources réservées aux étudiants inscrits.
+- Le paiement ne doit pas être présenté comme une fonctionnalité disponible tant qu'il n'a pas été étudié avec les utilisateurs.
+
+## 5. Conformité à la Definition of Done
+
+Les éléments suivants ont été considérés comme terminés :
+
+- la vision du produit est cohérente avec les personas ;
+- les epics et les User Stories sont exprimées selon le format établi ;
+- les stories prioritaires sont estimées et classées avec MoSCoW ;
+- la maquette couvre la navigation principale, la recherche, les filtres et la reprise d'un cours ;
+- les thèmes principaux sont adaptés à l'interface claire et à la présentation mobile ;
+- les liens internes du projet restent cohérents avec les fichiers livrés ;
+- les documents utilisent une structure Markdown lisible et UTF-8.
+
+## 6. Décisions et ajustements
+
+- **Décision :** L'incrément suivant peut commencer, sous réserve de garder les cours de mathématiques au centre du produit.
+- **Sprint suivant :** Mettre en place l'accès aux cours, les matières, les leçons, les ressources PDF et la gestion de base côté tuteur.
+- **À vérifier :** Valider avec des étudiants la compréhension des niveaux, des prérequis et des catégories de cours.
+- **Point d'attention :** Vérifier que la lecture des leçons sur mobile reste fluide avant d'ajouter des fonctionnalités secondaires.
+- **Résultat de la revue :** **GO conditionnel** — poursuivre vers Sprint 1 avec les corrections et validations retenues dans cette séance.

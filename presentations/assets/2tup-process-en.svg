@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 720" role="img" aria-labelledby="title description">
+  <title id="title">2TUP Y-cycle process</title>
+  <desc id="description">Functional and technical analysis branches converge into design, implementation, testing, and acceptance.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#d4424e"/>
+    </marker>
+    <marker id="arrow-light" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#e87f87"/>
+    </marker>
+    <style>
+      .label { font-family: Aptos, "Segoe UI", sans-serif; fill: #0e0506; font-size: 20px; font-weight: 600; }
+      .small { font-family: Aptos, "Segoe UI", sans-serif; fill: #70585b; font-size: 17px; }
+      .branch { font-family: Aptos, "Segoe UI", sans-serif; fill: #0e0506; font-size: 23px; font-weight: 700; }
+      .box { fill: #ffffff; stroke: #efd0d3; stroke-width: 3; }
+      .constraint { fill: #d4424e; }
+      .flow { fill: none; stroke: #d4424e; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+      .loop { fill: none; stroke: #e87f87; stroke-width: 4; stroke-linecap: round; }
+    </style>
+  </defs>
+  <rect width="1024" height="720" fill="#fcf3f4"/>
+  <path class="constraint" d="M58 38H406L450 67L406 96H58L98 67Z"/>
+  <text x="255" y="63" text-anchor="middle" fill="#ffffff" font-family="Aptos, Segoe UI, sans-serif" font-size="18" font-weight="700">FUNCTIONAL CONSTRAINTS</text>
+  <path class="constraint" d="M966 38H618L574 67L618 96H966L926 67Z"/>
+  <text x="769" y="63" text-anchor="middle" fill="#ffffff" font-family="Aptos, Segoe UI, sans-serif" font-size="18" font-weight="700">TECHNICAL CONSTRAINTS</text>
+
+  <text class="branch" x="276" y="136" text-anchor="middle">Functional Branch</text>
+  <text class="branch" x="748" y="136" text-anchor="middle">Technical Branch</text>
+
+  <rect class="box" x="118" y="155" width="316" height="62" rx="12"/>
+  <text class="label" x="276" y="181" text-anchor="middle">
+    <tspan x="276">Capture Functional</tspan>
+    <tspan x="276" dy="23">Requirements</tspan>
+  </text>
+  <rect class="box" x="590" y="155" width="316" height="62" rx="12"/>
+  <text class="label" x="748" y="181" text-anchor="middle">
+    <tspan x="748">Capture Technical</tspan>
+    <tspan x="748" dy="23">Requirements</tspan>
+  </text>
+
+  <path class="flow" d="M276 217V264" marker-end="url(#arrow)"/>
+  <path class="flow" d="M748 217V264" marker-end="url(#arrow)"/>
+  <rect class="box" x="156" y="271" width="240" height="58" rx="12"/>
+  <text class="label" x="276" y="307" text-anchor="middle">Analysis</text>
+  <rect class="box" x="628" y="271" width="240" height="58" rx="12"/>
+  <text class="label" x="748" y="307" text-anchor="middle">General Design</text>
+
+  <path class="flow" d="M276 329L420 402" marker-end="url(#arrow)"/>
+  <path class="flow" d="M748 329L604 402" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="362" y="409" width="300" height="54" rx="12"/>
+  <text class="label" x="512" y="443" text-anchor="middle">Preliminary Design</text>
+  <path class="flow" d="M512 463V477" marker-end="url(#arrow)"/>
+  <rect class="box" x="362" y="483" width="300" height="54" rx="12"/>
+  <text class="label" x="512" y="517" text-anchor="middle">Detailed Design</text>
+  <path class="flow" d="M512 537V551" marker-end="url(#arrow)"/>
+  <rect class="box" x="362" y="557" width="300" height="54" rx="12"/>
+  <text class="label" x="512" y="591" text-anchor="middle">Implementation &amp; Testing</text>
+  <path class="flow" d="M512 611V625" marker-end="url(#arrow)"/>
+  <rect class="box" x="362" y="631" width="300" height="48" rx="12"/>
+  <text class="label" x="512" y="662" text-anchor="middle">Acceptance Testing</text>
+
+  <path class="loop" d="M868 298C930 298 937 353 906 370" marker-end="url(#arrow-light)"/>
+  <path class="loop" d="M868 370C823 370 817 323 839 307" marker-end="url(#arrow-light)"/>
+  <text class="small" x="898" y="342" text-anchor="middle">Prototype</text>
+</svg>

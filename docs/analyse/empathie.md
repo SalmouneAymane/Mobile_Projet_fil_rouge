@@ -1,6 +1,6 @@
 # Empathy Maps — Online Learning
 
-**Date:** 18/12/26
+**Date:** Friday - 18/12/2026
 
 ## 1. Sabiri — Tutor Protecting and Sharing Course Content
 
